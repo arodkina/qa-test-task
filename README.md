@@ -2,7 +2,7 @@
 
 ## QA assignment
 
-- **Task 1 — Bug report:** [Issue #1](https://github.com/arodkina/deovr-e2e/issues/1)
+- **Task 1 — Bug report:** [Issue #1](https://github.com/arodkina/qa-test-task/issues/1)
 - **Task 2 — Test checklist:** [CHECKLIST.md](CHECKLIST.md)
 - **Task 3 — E2E test:** this repository (details below)
 
