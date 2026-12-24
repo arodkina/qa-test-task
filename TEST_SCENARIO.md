@@ -2,7 +2,7 @@
 
 **User path:** home page → search → search results → video page → play → pause
 **Link:** https://deovr.com/
-**Why this path:** it is the most common thing a visitor does on DeoVR, and it crosses the three
+**Why this path:** it is the main reason a visitor comes to DeoVR, and it crosses the three
 core parts of the product: search, the video page and the player. A break anywhere on this path
 means the visitor cannot watch anything.
 
