@@ -1,5 +1,13 @@
 # DeoVR E2E: search → open video → play
 
+## QA assignment
+
+- **Task 1 — Bug report:** [Issue #1](https://github.com/arodkina/deovr-e2e/issues/1)
+- **Task 2 — Test checklist:** [CHECKLIST.md](CHECKLIST.md)
+- **Task 3 — E2E test:** this repository (details below)
+
+## About the test
+
 An end-to-end test for [DeoVR](https://deovr.com/): a guest searches for a video, opens the first
 free result, starts playback, checks that time is running, then pauses and checks that it stops.
 
